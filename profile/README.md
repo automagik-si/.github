@@ -22,7 +22,7 @@ Use one, or bring them together. Each block puts your own agents to work, on you
 | <picture><source media="(prefers-color-scheme: dark)" srcset="./art/block-cloud-dark.png"><img src="./art/block-cloud-light.png" width="48" height="48" alt=""></picture><br>**Cloud** | One sign-in, organisations and hosted workspaces. Coming soon. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="./art/block-mykes-dark.png"><img src="./art/block-mykes-light.png" width="48" height="48" alt=""></picture><br>**Mykes** | Coming soon. |
 
-Free and open source under Apache-2.0. Docs: [docs.automagik.dev](https://docs.automagik.dev)
+Free and open source under Apache-2.0. Docs: [docs.automagik.si](https://docs.automagik.si)
 
 ---
 
